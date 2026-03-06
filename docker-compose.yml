@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  brand-guardian:
+    build: .
+    container_name: brand_guardian_ai
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    command: python main.py
